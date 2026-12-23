@@ -8,3 +8,4 @@ data/topics/*
 .pytest_cache/
 .DS_Store
 docs/
+video/

@@ -2,6 +2,10 @@
 
 A local, chapter-grounded AI Tutor built with **FastAPI**, **PyMuPDF**, **NumPy**, **Ollama** (`llama3.2:3b` + `nomic-embed-text`), and **LangGraph**.
 
+## Demo Video
+
+- [Watch Demo Video (Google Drive)](https://drive.google.com/file/d/1wePiDbO9CpehlVnJkouCHF9DxbQmIiej/view?usp=sharing)
+
 ## Architecture
 
 ```mermaid
