@@ -42,17 +42,3 @@ uvicorn app.main:app --reload
 ```
 
 > **Note:** Unit and API tests use deterministic fake-model mode (`USE_FAKE_MODELS=true`) for plumbing verification. Real semantic quality evaluation requires a running Ollama server, the Sound chapter PDF, and the 6 diagram PNGs in `static/images/`.
-
-## Documentation
-
-- [Architecture](docs/architecture.md)
-- [Data Flow](docs/data-flow.md)
-- [Technology Decisions](docs/technology-decisions.md)
-- [Algorithms](docs/algorithms.md)
-- [Mathematics](docs/mathematics.md)
-- [Code Walkthrough](docs/code-walkthrough.md)
-- [Interview Guide](docs/interview-guide.md)
-- [Interview Questions (100+)](docs/interview-questions.md)
-- [Evaluation Report](docs/evaluation-report.md)
-- [Limitations](docs/limitations.md)
-- [Demo Script](docs/demo-script.md)
