@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent AI Tutor</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>Intelligent AI Tutor</h1>
+        <p class="subtitle">Chapter-grounded RAG assistant with automatic diagram retrieval</p>
+      </div>
+      <div id="health-badge" class="badge badge-muted">Checking models...</div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="card">
+          <h2>1. Upload Chapter PDF</h2>
+          <form id="upload-form">
+            <label for="pdf-input" class="file-label">Select a textbook PDF</label>
+            <input id="pdf-input" type="file" accept=".pdf,application/pdf" required />
+            <button id="upload-btn" type="submit">Upload &amp; Index</button>
+          </form>
+          <div id="upload-status" class="status-text" aria-live="polite"></div>
+        </section>
+
+        <section class="card" id="topic-card" hidden>
+          <h2>Active Chapter</h2>
+          <p><strong>Topic ID:</strong> <span id="topic-id-val"></span></p>
+          <p><strong>Pages:</strong> <span id="topic-pages-val"></span></p>
+          <p><strong>Chunks:</strong> <span id="topic-chunks-val"></span></p>
+        </section>
+      </aside>
+
+      <section class="chat-panel card">
+        <div id="chat-messages" class="chat-messages" aria-live="polite">
+          <div class="empty-state">Upload a textbook chapter PDF to start asking questions.</div>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+          <input
+            id="question-input"
+            type="text"
+            placeholder="Ask a question about the uploaded chapter..."
+            disabled
+            required
+          />
+          <button id="send-btn" type="submit" disabled>Ask</button>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

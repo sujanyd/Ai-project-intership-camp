@@ -1,0 +1,56 @@
+[
+  {
+    "id": "img_school_bell",
+    "filename": "SchoolBellVibration.png",
+    "title": "Vibration of a School Bell",
+    "keywords": ["bell", "vibration", "ringing", "metal", "sound production"],
+    "description": "Diagram showing a school bell vibrating when struck by a hammer, illustrating how vibrating objects produce sound.",
+    "topic": "sound",
+    "source": "Sound Chapter Diagram 1"
+  },
+  {
+    "id": "img_rubber_band",
+    "filename": "VibrationOfRubberBand.png",
+    "title": "Vibration of a Stretched Rubber Band",
+    "keywords": ["rubber band", "plucked", "vibration", "oscillation", "to and fro"],
+    "description": "Diagram of a stretched rubber band plucked in the middle, showing to-and-fro oscillatory motion that produces sound.",
+    "topic": "sound",
+    "source": "Sound Chapter Diagram 2"
+  },
+  {
+    "id": "img_vocal_cords",
+    "filename": "VocalCordsDiagram.png",
+    "title": "Human Larynx and Vocal Cords",
+    "keywords": ["vocal cords", "larynx", "voice box", "human", "throat", "speech"],
+    "description": "Anatomical diagram of the human voice box (larynx) showing stretched vocal cords that vibrate when air passes through them.",
+    "topic": "sound",
+    "source": "Sound Chapter Diagram 3"
+  },
+  {
+    "id": "img_musical_instruments",
+    "filename": "MusicalInstrumentsVibrationChart.png",
+    "title": "Musical Instruments and Their Vibrating Parts",
+    "keywords": ["musical instruments", "tabla", "flute", "veena", "membrane", "air column", "string"],
+    "description": "Chart comparing musical instruments and their sound-producing vibrating parts: stretched string, stretched membrane, and vibrating air column.",
+    "topic": "sound",
+    "source": "Sound Chapter Diagram 4"
+  },
+  {
+    "id": "img_compression_rarefaction",
+    "filename": "CompressionAndRefraction.png",
+    "title": "Compression and Rarefaction in a Sound Wave",
+    "keywords": ["compression", "rarefaction", "longitudinal wave", "pressure", "medium", "propagation"],
+    "description": "Diagram illustrating longitudinal sound wave propagation through air with alternating high-pressure compression regions and low-pressure rarefaction regions (note: filename says Refraction, content depicts rarefaction).",
+    "topic": "sound",
+    "source": "Sound Chapter Diagram 5"
+  },
+  {
+    "id": "img_reflection_sound",
+    "filename": "ReflectionOfSound.png",
+    "title": "Reflection of Sound and Echo",
+    "keywords": ["reflection", "echo", "incident", "reflected", "hard surface", "angle"],
+    "description": "Diagram showing sound waves striking a hard surface and reflecting back, demonstrating the laws of reflection and echo formation.",
+    "topic": "sound",
+    "source": "Sound Chapter Diagram 6"
+  }
+]
